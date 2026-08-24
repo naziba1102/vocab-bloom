@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vocab Bloom</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="login" class="page"><div class="card">
+<div class="flower">✿</div><p class="eyebrow">VOCAB BLOOM</p>
+<h1>Grow your English,<br><i>one word at a time.</i></h1>
+<p class="muted">A step-by-step vocabulary journey from A1 to C2.</p>
+<form id="loginForm">
+<label>Name</label><input id="name" required maxlength="30" placeholder="Your name">
+<label>Username</label><input id="username" required maxlength="20" placeholder="Choose a username">
+<button>Start learning →</button>
+</form><small>Progress is saved on this device.</small>
+</div></div>
+
+<div id="home" class="hidden">
+<header><div class="brand">✿ Vocab Bloom</div><div class="user">Hi, <b id="hello"></b> ♡</div></header>
+<main><section class="hero"><div><p class="eyebrow">YOUR JOURNEY</p><h2>Small steps.<br><i>Big vocabulary.</i></h2><p class="muted">Complete each level to unlock the next.</p></div>
+<div class="ring" id="ring"><strong id="percent">0%</strong><span>overall</span></div></section>
+<div id="levels" class="levels"></div>
+<div class="tip"><span>☼</span><div><b>Study tip</b><p>Review old words before learning new ones. Consistency beats cramming.</p></div></div>
+</main></div>
+
+<div id="lesson" class="hidden">
+<header><button id="back" class="back">← Levels</button><div class="brand">✿ Vocab Bloom</div><div class="user" id="levelBadge"></div></header>
+<main class="lesson"><p class="eyebrow" id="levelEyebrow"></p><h2 id="levelTitle"></h2><p class="muted" id="levelDesc"></p>
+<div class="bar"><span id="bar"></span></div>
+<div class="wordcard"><small id="counter"></small><div class="word" id="word"></div><div class="pron" id="pron"></div>
+<div class="meaning" id="meaning">Tap “Show meaning”</div><div class="example" id="example"></div>
+<button id="show">Show meaning</button><button id="next">I know this word →</button></div>
+</main></div>
+
+<div id="done" class="page hidden"><div class="card"><div class="flower">✿</div><p class="eyebrow">LEVEL COMPLETE</p><h2 id="doneTitle"></h2><p class="muted" id="doneText"></p><button id="continue">Continue →</button></div></div>
+<script src="script.js"></script>
+</body></html>
